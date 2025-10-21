@@ -1,0 +1,201 @@
+/* src/css/style.css - TU ORIGINAL RESTAURADO + ARREGLOS MÍNIMOS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { /* Añadido para sticky footer */
+    height: 100%;
+}
+
+body {
+    font-family: 'Lucida Grande', Tahoma, Verdana, Arial, sans-serif;
+    /* background-color: #f0f2f5; - Quitamos esto, usamos la imagen */
+    /* --- ARREGLO STICKY FOOTER --- */
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+    /* --- FIN ARREGLO --- */
+    background-image: url('../images/PosterGaleria.jpg'); /* TU IMAGEN ORIGINAL */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Añadido para que no se repita al hacer scroll */
+    position: relative; /* Lo dejamos por si acaso */
+    color: #333; /* Color base */
+}
+
+/* --- INTERACTIVIDAD ROTA ARREGLADA --- */
+/* body::before { ... } HA SIDO ELIMINADO */
+/* --- FIN ARREGLO --- */
+
+header {
+    background: linear-gradient(to bottom, #572364 0%, #572346 50%, #842593 100%);
+    border-bottom: 1px solid #2d4373;
+    height: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    position: sticky; /* Sticky como en tu original */
+    top: 0;
+    z-index: 100;
+}
+
+.logo::before {
+    content: "PosterDream";
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: -1px; /* Original */
+    text-shadow: 0 1px 2px rgba(0,0,0,0.3); /* Original */
+}
+
+header nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+    margin: 0; padding: 0;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+header nav a:hover, header nav a.active {
+    color: #ffd700;
+}
+
+main {
+    flex: 1; /* --- ARREGLO STICKY FOOTER --- */
+    padding-top: 1px; /* Evita colapso de márgenes */
+    padding-bottom: 1px;
+}
+
+/* --- FONDO PARA LEGIBILIDAD (Arreglo Opacidad) --- */
+/* Solo las secciones principales tendrán fondo blanco */
+main > section,
+.about-content, /* Contenedor Nosotros */
+.cart-super-container, /* Contenedor Carrito */
+.contact-hero { /* Contenedor Contacto */
+    background-color: rgba(255, 255, 255, 0.93); /* Fondo blanco traslúcido */
+    padding: 25px;
+    margin: 30px auto; /* Centra y da espacio */
+    border-radius: 8px;
+    max-width: 1200px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+/* Excepción: .hero de Home NO lleva fondo blanco */
+.hero {
+    background-color: transparent !important; /* Asegura transparencia */
+    box-shadow: none !important;
+    padding: 40px 20px !important; /* Padding original */
+    margin: 0 auto !important; /* Centrado */
+    min-height: 50vh; /* Centrado vertical */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #333;
+}
+.hero h1 { /* Estilo original */
+    font-size: 3.5rem;
+    color: #572364;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    margin-bottom: 0.5em;
+}
+.hero p { /* Estilo original */
+    font-size: 1.2rem;
+    line-height: 1.6;
+    max-width: 700px;
+}
+
+/* --- HOMEPAGE: FEATURES (Grid original) --- */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Original */
+    gap: 25px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+    background-color: transparent !important; /* Sin fondo extra */
+    box-shadow: none !important;
+}
+.feature-card { /* Estilo original */
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.feature-card h3 { color: #572364; margin-bottom: 10px; }
+
+/* --- PRODUCTOS (Grid y Filtros originales) --- */
+.productos-hero { /* Estilo original */
+    text-align: center; padding: 40px 20px; background-color: rgba(87, 35, 100, 0.85); color: white; margin-bottom: 30px; border-radius: 8px; max-width: 1200px; margin-left: auto; margin-right: auto;
+}
+.productos-hero h1 { margin-bottom: 10px; font-size: 2.5rem; }
+.filtros-categorias { /* Estilo original */
+    display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin: 0 auto 30px auto; max-width: 1000px; padding: 0 10px;
+}
+.filtro-btn { /* Estilo original */
+    padding: 10px 22px; font-size: 16px; font-weight: bold; color: #572364; background-color: #ffffff; border: 2px solid #572364; border-radius: 25px; cursor: pointer; transition: all 0.3s ease;
+}
+.filtro-btn:hover { background-color: #572364; color: #fff; }
+.filtro-btn.active { background-color: #572364; color: #fff; box-shadow: 0 0 10px rgba(87, 35, 100, 0.5); }
+.productos-grid { /* Estilo original */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto 30px auto;
+    padding: 0 20px;
+}
+
+/* --- NOSOTROS (Grid original) --- */
+.about-hero { text-align: center; padding: 40px 20px; background-color: rgba(87, 35, 100, 0.85); color: white; margin-bottom: 30px; border-radius: 8px; max-width: 1200px; margin-left: auto; margin-right: auto;}
+.about-hero h1 { margin-bottom: 10px; font-size: 2.5rem; }
+.about-section { margin-bottom: 30px; }
+.team-grid { /* Estilo original */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+}
+.team-member { text-align: center; }
+.member-photo { width: 90px; height: 90px; background-color: #e0e0e0; border-radius: 50%; margin: 0 auto 10px auto; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; font-weight: bold; color: #666;}
+
+/* --- CONTACTO (Estilos originales) --- */
+.contact-hero { max-width: 700px; }
+.contact-hero-content { text-align: center; }
+.contact-hero h2 { color: #572364; margin-bottom: 15px; font-size: 2rem; }
+.contact-form label { display: block; text-align: left; margin: 15px 0 5px 0; font-weight: bold; }
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+  width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 4px; font-size: 1rem;
+}
+.contact-form textarea { min-height: 120px; }
+.cta-button {
+  background-color: #842593; color: white; padding: 12px 25px; border: none; border-radius: 5px; cursor: pointer; font-size: 1rem; font-weight: bold; transition: background-color 0.3s ease; margin-top: 20px;
+}
+.cta-button:hover { background-color: #572364; }
+
+/* --- FOOTER (Estilo original + Arreglo) --- */
+.footer {
+    background-color: #333;
+    color: #c6d4df;
+    padding: 20px;
+    text-align: center;
+    margin-top: auto; /* Pega al final gracias al flex del body */
+}
+.footer-content { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; flex-wrap: wrap; }
+.footer-links { display: flex; gap: 25px; } /* Original */
+.footer-links a { color: #c6d4df; text-decoration: none; font-size: 14px; transition: color 0.3s ease; white-space: nowrap; } /* Original */
+.footer-links a:hover { color: #ffffff; text-decoration: underline; } /* Original */

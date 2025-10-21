@@ -1,0 +1,29 @@
+/* src/components/organisms/Footer/Footer.css */
+.footer {
+  background-color: #333;
+  color: #c6d4df;
+  padding: 20px;
+  text-align: center;
+  margin-top: auto; /* Pega el footer abajo */
+}
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+.footer-links {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+.footer-links a {
+  color: #c6d4df;
+  text-decoration: none;
+  font-size: 14px;
+}
+.footer-links a:hover {
+  color: #ffffff;
+}

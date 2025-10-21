@@ -1,0 +1,45 @@
+/* src/components/organisms/LoginForm/LoginForm.css */
+.loginNav {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.loginNav p {
+  color: white;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+.loginNav a {
+  color: #c6d4df;
+  font-size: 11px;
+  text-decoration: none;
+  display: block;
+  margin-top: 4px;
+}
+.loginNav a:hover {
+  text-decoration: underline;
+}
+
+/* Sobrescribimos el estilo del átomo Input SÓLO para esta barra */
+.login-input.atomic-input {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 5px 8px;
+  font-size: 13px;
+  margin-bottom: 0;
+  width: 160px; /* Ancho específico del login */
+}
+
+/* Sobrescribimos el estilo del átomo Button SÓLO para este botón */
+.BtnIngresar.atomic-button {
+  background-color: #572364;
+  border: 1px solid #3a1a42;
+  font-size: 13px;
+  padding: 6px 12px;
+  width: auto; /* Ancho automático */
+  margin-top: 18px; /* Para alinear con los inputs */
+}
+.BtnIngresar.atomic-button:hover {
+  background-color: #4a1d53;
+}

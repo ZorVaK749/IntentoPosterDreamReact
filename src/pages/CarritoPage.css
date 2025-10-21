@@ -1,0 +1,22 @@
+/* src/pages/CarritoPage.css (CSS de tu carrito.html) */
+.cart-outer { padding: 20px; max-width: 1200px; margin: 0 auto; }
+.cart-super-container { background: rgba(255, 255, 255, 0.95); padding: 20px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+.cart-main { display: grid; grid-template-columns: 1fr 300px; gap: 20px; }
+.cart-table { width: 100%; border-collapse: collapse; }
+.cart-table th, .cart-table td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+.cart-table th { background-color: #572364; color: white; }
+.cart-table img { width: 50px; height: 50px; object-fit: cover; border-radius: 4px; }
+.cantidad-input { width: 60px; padding: 5px; text-align: center; border-radius: 4px; border: 1px solid #ccc; }
+.delete-item { background: #e74c3c; color: white; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer; }
+.delete-item:hover { background: #c0392b; }
+.cart-summary { background: #f9f9f9; padding: 20px; border-radius: 8px; }
+.cart-summary h3 { margin-top: 0; }
+.cart-summary p { font-size: 1.2rem; font-weight: bold; }
+.cart-summary span { color: #572364; }
+/* Usa el átomo Button, pero lo personaliza */
+.cart-btn.atomic-button { margin-top: 10px; }
+.cart-btn.vaciar.atomic-button { background-color: #e74c3c; }
+.cart-btn.vaciar.atomic-button:hover { background-color: #c0392b; }
+.cart-btn.comprar.atomic-button { background-color: #2ecc71; }
+.cart-btn.comprar.atomic-button:hover { background-color: #27ae60; }
+.cart-empty { text-align: center; padding: 40px; font-size: 1.2rem; color: #777; }

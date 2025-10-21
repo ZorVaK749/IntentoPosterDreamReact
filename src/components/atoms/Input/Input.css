@@ -1,0 +1,11 @@
+/* src/components/atoms/Input/Input.css */
+/* SOLO estiliza .atomic-input */
+.atomic-input {
+  width: 100%;
+  padding: 12px;
+  /* margin-bottom lo maneja el padre (FormGroup) */
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+}
+/* NO poner aquí estilos para 'input' genérico o 'body' */
